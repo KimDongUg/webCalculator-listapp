@@ -160,16 +160,16 @@ function PaywallModal({ onReset }) {
             언제든지 구독을 취소할 수 있습니다
           </p>
 
-          {/* 개발용 리셋 버튼 */}
-          {import.meta.env.DEV && onReset && (
+          {/* 다시 체험하기 버튼 */}
+          {onReset && (
             <button
               onClick={onReset}
-              aria-label="개발용 사용 횟수 초기화"
-              className="w-full mt-4 text-sm bg-yellow-400 text-yellow-900 px-4 py-2 rounded-lg
-                hover:bg-yellow-500 font-medium
-                focus:outline-none focus:ring-2 focus:ring-yellow-400"
+              aria-label="무료 체험 다시 시작하기"
+              className="w-full mt-4 text-sm text-gray-500 hover:text-gray-700
+                underline font-medium
+                focus:outline-none focus:ring-2 focus:ring-gray-400 rounded"
             >
-              [DEV] 사용 횟수 초기화
+              무료 체험 다시 해보기
             </button>
           )}
         </div>
